@@ -1,9 +1,7 @@
 import java.util.*;
 /**
- * Write a description of class PostfixEvaluator here.
- *
- * @author (your name)
- * @version (a version number or a date)
+ * Alaa Mohammed Awadh 
+ * 2231164766 
  */
 public class PostfixEvaluator
 {
