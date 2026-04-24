@@ -1,9 +1,7 @@
 import java.util.*;
 /**
- * Write a description of class InfixToPostfix here.
- *
- * @author (your name)
- * @version (a version number or a date)
+ * Rawan Mohammad Alwajea  
+ * 2231168757 
  */
 public class InfixToPostfix{
     public static List<String> convert(List<String> tokens)
