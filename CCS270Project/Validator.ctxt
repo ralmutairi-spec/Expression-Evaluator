@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Validator
+comment0.text=\n\ Reem\ Yousef\ ALmuatiri\n\ 2231122265\n
+comment1.params=tokens
+comment1.target=boolean\ checkParentheses(java.util.List)
+comment2.params=s
+comment2.target=boolean\ isNumber(java.lang.String)
+comment3.params=tokens
+comment3.target=boolean\ isValid(java.util.List)
+numComments=4

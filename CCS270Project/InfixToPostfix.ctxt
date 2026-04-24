@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=InfixToPostfix
+comment0.text=\n\ Write\ a\ description\ of\ class\ InfixToPostfix\ here.\n\n\ @author\ (your\ name)\n\ @version\ (a\ version\ number\ or\ a\ date)\n
+comment1.params=tokens
+comment1.target=java.util.List\ convert(java.util.List)
+comment2.params=op
+comment2.target=int\ precedence(java.lang.String)
+numComments=3
