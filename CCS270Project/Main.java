@@ -18,7 +18,10 @@ public class Main
             
             List<String> postfix = InfixToPostfix.convert(tokens);
             System.out.println("Postfix: " + postfix);
+int result = PostfixEvaluator.evaluate(postfix);
 
+    System.out.println("Result: " + result);
+            
         } else {
             System.out.println("Fix the expression and try again.");
         }
